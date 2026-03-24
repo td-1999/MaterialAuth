@@ -1,6 +1,6 @@
-PatentVault
+MaterialAuth
 
-PatentVault is a decentralized IP protection smart contract built on Clarity that enables mechanical designers, engineers, and innovators to timestamp and immutably store design files, CAD models, and engineering specifications with cryptographic proof of creation.
+MaterialAuth is a decentralized IP protection smart contract built on Clarity that enables mechanical designers, engineers, and innovators to timestamp and immutably store design files, CAD models, and engineering specifications with cryptographic proof of creation.
 
  Features
 
@@ -69,9 +69,9 @@ Each design record contains:
  Installation
 
 bash
-clarinet new patentvault
-cd patentvault
- Copy the contract code to contracts/patentvault.clar
+clarinet new MaterialAuth
+cd MaterialAuth
+ Copy the contract code to contracts/MaterialAuth.clar
 clarinet check
 
 
@@ -94,7 +94,7 @@ For mainnet/testnet deployment, use the Clarinet deployment tools.
 
  Register a Design
 clarity
-(contractcall? .patentvault 
+(contractcall? .MaterialAuth 
   registerdesign
   u"My CAD Model"
   u"QmXxxx..."
@@ -105,12 +105,12 @@ clarity
 
  Retrieve Design Information
 clarity
-(contractcall? .patentvault getdesign u0)
+(contractcall? .MaterialAuth getdesign u0)
 
 
  Verify Creator
 clarity
-(contractcall? .patentvault iscreator u0 'SP2XJFX8MSMT1M2YQZ8FQXQ9JZV1V3Z7Z7Z')
+(contractcall? .MaterialAuth iscreator u0 'SP2XJFX8MSMT1M2YQZ8FQXQ9JZV1V3Z7Z7Z')
 
 
  Security Considerations
